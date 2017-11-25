@@ -1,5 +1,3 @@
-## Commands
-
 To create a command, you must first go to modules/chat.js and add the command to the commands array, we use this to avoid malicious codes.  
 `const commands = ["item","api","info","yournewcommand"];`  
 
